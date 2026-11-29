@@ -3,9 +3,26 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
+  audioplayers_windows
+  battery_plus
+  cloud_firestore
+  connectivity_plus
+  file_selector_windows
+  firebase_auth
+  firebase_core
+  flutter_pos_printer_platform_image_3_sdt
+  flutter_secure_storage_windows
+  geolocator_windows
+  permission_handler_windows
+  print_bluetooth_thermal
+  share_plus
+  sqlite3_flutter_libs
+  url_launcher_windows
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST
+  flutter_local_notifications_windows
+  jni
 )
 
 set(PLUGIN_BUNDLED_LIBRARIES)
