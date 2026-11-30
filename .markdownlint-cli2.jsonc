@@ -1,0 +1,10 @@
+{
+  // Repo-local config for the shared Code Quality workflow's Markdown Lint
+  // job. Default rules stay enabled for everything not listed below.
+  "ignores": [
+    // error_log.md is written by the build-failure recorder (failure table,
+    // bare run URLs); it is machine output, not authored prose, and the next
+    // recorded failure would overwrite any hand edit.
+    "error_log.md"
+  ]
+}
