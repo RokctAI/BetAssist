@@ -1,3 +1,24 @@
+## 1.118.3
+
+- fix: the AppSheet drag handle is drawn inside the sheet's paper, not on the dim backdrop above it.
+- feat: AppSheetOption and AppSheetChoice take an optional `leading` widget that replaces the round icon in the 34x34 slot (askAppMenu passes it through), e.g. a map app's logo.
+
+## 1.118.2
+
+- fix: an open AppSheet restyles when the theme mode flips (paper inside the builder). AppHelpers.showAlertDialog and ComingSoonDialog use the shared sheet; no AlertDialog left in base.
+
+## 1.118.1
+
+- AppSheetHead's tag pill is optional; showAppSheet(dismissible: false) for a sheet that must be answered.
+
+## 1.118.0
+
+- feat: shared AppSheet (heading, choice rows, yes/no question) for every app's sheets and menus, in the Delete account look (Ray, 29 Nov 2026). Sticks uses it with its own colours.
+
+## 1.117.0
+
+- feat: shared Delete account sheet (what goes with the account, hold to delete, Keep my account), used by Supacharge, Driver and Manager.
+
 ## 1.116.1
 
 - fix: release builds failed to compile (AssetBundle not imported in whats_new.dart).

@@ -1,3 +1,15 @@
+## 1.26.4
+
+- fix(tour): the Login and Reset password tour steps also find a home SDK's own welcome buttons by their key suffix (`.login.login`, `.login.register`). Polaris keys its buttons `polaris.login.*`, so its tour tapped nothing and captured the same picture for Login and Reset password.
+
+## 1.26.3
+
+- fix: the resend-code button on the confirmation sheet had `background` and `textColor` set twice, so auth_sdk did not compile (Manager build, 29 Nov). It keeps the outlined look beside the filled Confirm.
+
+## 1.26.1
+
+- fix(tour): the Register and Reset password tour steps now reach their own sheets on every login style (card, statement, photo). They close sheets on any navigator, and find the buttons by the statement keys or by the labels "Continue with email" and "Create an account". Launcher, Polaris and Driver tours had stopped on two identical pictures.
+
 ## 1.26.0
 
 - feat: `StatementEntry`, the approved "statement" login (Ray, 2026-11-27/28) shared by Juvo Driver, Manager and Launcher: wordmark and Skip, glow, mono label, two-line headline, promise, two facts, main button, Create an account and terms. A home SDK fills a `StatementEntrySpec` (words as translation keys, dark and light colours) through `AuthEntryConfig.pageBuilder`. Skip hides when the app has no guest surface (`showsGuestSkip = false`). Scrolls on very short phones.

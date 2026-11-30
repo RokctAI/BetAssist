@@ -106,7 +106,7 @@
       }
     },
     "base_sdk": {
-      "version": "1.116.1",
+      "version": "1.120.1",
       "files": {
         "lib/main.dart": "1e386ac58c0f0508f0553b18136e7613f10f5d2536b8f9f036453155e2762051",
         "lib/presentation/app_widget.dart": "31cc82c45b6e2d88a1ecfe7609daec187095a7be9b8846f1963ebeedead7433e",
@@ -234,7 +234,7 @@
       }
     },
     "auth_sdk": {
-      "version": "1.25.0",
+      "version": "1.26.4",
       "files": {
         "lib/presentation/routes/auth_route_pages.dart": "324cea053914435dd428174b60946c6431dc15ca8e8e8df2a69f66c2cad4f3c5",
         "lib/presentation/routes/registration_step_pages.dart": "68aed195fc07db746a0919c7ba6d47ffa445ca86e7d9cf6ee50fbcb00e82d3c2",
@@ -387,7 +387,7 @@
       ]
     },
     "wallet_sdk": {
-      "version": "1.9.5",
+      "version": "1.11.0",
       "files": {
         "lib/presentation/routes/wallet_route_pages.dart": "86d07bc5c2e239b713c49a9caa4f2dc6007ec1e20aa9519aeb960f3fcc8ee5a7"
       },
@@ -748,8 +748,8 @@
       "hash": "074fe7243b6478c1"
     },
     "base": {
-      "version": "1.116.1",
-      "hash": "1643adee09791b89"
+      "version": "1.120.1",
+      "hash": "2917bcab9dbc28a4"
     },
     "comms": {
       "version": "1.23.7",
@@ -760,16 +760,16 @@
       "hash": "c00e718e39b9e718"
     },
     "auth": {
-      "version": "1.25.0",
-      "hash": "64c92f241ced915e"
+      "version": "1.26.4",
+      "hash": "a2f36b9f9476b632"
     },
     "users": {
       "version": "1.5.4",
       "hash": "3e77e6342dfd0f4b"
     },
     "wallet": {
-      "version": "1.9.5",
-      "hash": "abc842c5f67265db"
+      "version": "1.11.0",
+      "hash": "cfbb11b907b9f627"
     },
     "processing": {
       "version": "1.0.2",

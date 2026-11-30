@@ -24,9 +24,12 @@
 sdk: auth
 imports:
   - "import 'package:auth_sdk/src/common/application/auth/auth.dart';"
+  - "import 'package:auth_sdk/src/common/services/auth_tr_keys.dart';"
+  - "import 'package:auth_sdk/src/common/presentation/pages/auth/login/statement_entry.dart';"
   - "import 'package:base_sdk/src/services/app_helpers.dart';"
   - "import 'package:base_sdk/src/services/tr_keys.dart';"
   - "import 'package:flutter_riverpod/flutter_riverpod.dart';"
+  - "import 'package:flutter/widgets.dart';"
 steps:
   # Screenshot steps for the auth sheets. These run before the demo sign-in
   # so the tour captures the auth screens while no session exists yet, then
@@ -42,10 +45,20 @@ steps:
       // way a user does - via its Login button.
       router.replaceNamed('/login');
       await Future<void>.delayed(const Duration(seconds: 3));
-      await tester.tap(
-        find.text(AppHelpers.getTranslation(TrKeys.login)).first,
-        warnIfMissed: false,
-      );
+      // Home SDKs can draw their own welcome (StatementEntry and others),
+      // so try the statement key first, then the known labels.
+      final Finder loginButton = <Finder>[
+        find.byKey(StatementEntry.loginKey),
+        // Home SDKs with their own welcome (e.g. Polaris) key their buttons
+        // '<sdk>.login.login' / '<sdk>.login.register'; match by suffix.
+        find.byWidgetPredicate((Widget w) =>
+            w.key is ValueKey<String> &&
+            (w.key! as ValueKey<String>).value.endsWith('.login.login')),
+        find.text(AppHelpers.getTranslation(TrKeys.login)),
+        find.text(AppHelpers.getTranslation(AuthTrKeys.continueWithEmail)),
+      ].firstWhere((Finder f) => f.evaluate().isNotEmpty,
+          orElse: () => find.text(AppHelpers.getTranslation(TrKeys.login)));
+      await tester.tap(loginButton.first, warnIfMissed: false);
   - key: auth_register
     title: "Create an account"
     caption: "New to {app_name}? Create your account in *a few easy steps*."
@@ -55,16 +68,30 @@ steps:
     dart: |
       // Close the login sheet, then open the register sheet from the
       // welcome screen's Register button.
-      final NavigatorState navigator =
-          tester.state(find.byType(Navigator).first);
-      if (navigator.canPop()) {
-        navigator.pop();
-        await Future<void>.delayed(const Duration(seconds: 2));
+      // Close every open sheet. Sheets can sit on the root navigator or a
+      // nested one, so walk them all (innermost first); /login itself is a
+      // single page, so nothing below it is popped.
+      for (final NavigatorState n in tester
+          .stateList<NavigatorState>(find.byType(Navigator))
+          .toList()
+          .reversed) {
+        for (int i = 0; i < 3 && n.canPop(); i++) {
+          n.pop();
+          await Future<void>.delayed(const Duration(milliseconds: 600));
+        }
       }
-      await tester.tap(
-        find.text(AppHelpers.getTranslation(TrKeys.register)).first,
-        warnIfMissed: false,
-      );
+      router.replaceNamed('/login');
+      await Future<void>.delayed(const Duration(seconds: 2));
+      final Finder registerButton = <Finder>[
+        find.byKey(StatementEntry.registerKey),
+        find.byWidgetPredicate((Widget w) =>
+            w.key is ValueKey<String> &&
+            (w.key! as ValueKey<String>).value.endsWith('.login.register')),
+        find.text(AppHelpers.getTranslation(TrKeys.register)),
+        find.text(AppHelpers.getTranslation(AuthTrKeys.createAnAccount)),
+      ].firstWhere((Finder f) => f.evaluate().isNotEmpty,
+          orElse: () => find.text(AppHelpers.getTranslation(TrKeys.register)));
+      await tester.tap(registerButton.first, warnIfMissed: false);
   - key: auth_reset_password
     title: "Reset your password"
     caption: "Forgot your password? {app_name} gets you back in with a *secure reset*."
@@ -75,16 +102,34 @@ steps:
       // Close the register sheet, reopen the login sheet, then tap
       // "Forgot password" - its handler swaps the login sheet for the
       // reset-password sheet, exactly the path a user takes.
-      final NavigatorState navigator =
-          tester.state(find.byType(Navigator).first);
-      if (navigator.canPop()) {
-        navigator.pop();
-        await Future<void>.delayed(const Duration(seconds: 2));
+      // Close every open sheet. Sheets can sit on the root navigator or a
+      // nested one, so walk them all (innermost first); /login itself is a
+      // single page, so nothing below it is popped.
+      for (final NavigatorState n in tester
+          .stateList<NavigatorState>(find.byType(Navigator))
+          .toList()
+          .reversed) {
+        for (int i = 0; i < 3 && n.canPop(); i++) {
+          n.pop();
+          await Future<void>.delayed(const Duration(milliseconds: 600));
+        }
       }
-      await tester.tap(
-        find.text(AppHelpers.getTranslation(TrKeys.login)).first,
-        warnIfMissed: false,
-      );
+      router.replaceNamed('/login');
+      await Future<void>.delayed(const Duration(seconds: 2));
+      // Home SDKs can draw their own welcome (StatementEntry and others),
+      // so try the statement key first, then the known labels.
+      final Finder loginButton = <Finder>[
+        find.byKey(StatementEntry.loginKey),
+        // Home SDKs with their own welcome (e.g. Polaris) key their buttons
+        // '<sdk>.login.login' / '<sdk>.login.register'; match by suffix.
+        find.byWidgetPredicate((Widget w) =>
+            w.key is ValueKey<String> &&
+            (w.key! as ValueKey<String>).value.endsWith('.login.login')),
+        find.text(AppHelpers.getTranslation(TrKeys.login)),
+        find.text(AppHelpers.getTranslation(AuthTrKeys.continueWithEmail)),
+      ].firstWhere((Finder f) => f.evaluate().isNotEmpty,
+          orElse: () => find.text(AppHelpers.getTranslation(TrKeys.login)));
+      await tester.tap(loginButton.first, warnIfMissed: false);
       await Future<void>.delayed(const Duration(seconds: 3));
       await tester.tap(
         find.text(AppHelpers.getTranslation(TrKeys.forgotPassword)).first,

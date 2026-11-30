@@ -1,3 +1,11 @@
+## 1.11.0
+
+- feat: the transaction detail sheet opens on the shared app sheet (showAppSheet with AppSheetHead) instead of a hand-made sheet shell. The WalletRowDetailSheet API is unchanged. Needs base_sdk 1.118.2.
+
+## 1.10.0
+
+- feat: the remove-card confirmation opens in the shared app sheet (base_sdk app_sheet.dart) as a danger question instead of an AlertDialog; same wording and buttons. Needs base_sdk 1.118.2.
+
 ## 1.9.5
 
 - feat(i18n): Afrikaans copy for 30 translation keys this SDK uses and English copy for 12, so both languages are complete. No behaviour change in English except proper wording where a key was humanized.
