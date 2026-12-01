@@ -15,8 +15,10 @@
 import 'dart:convert';
 import 'dart:typed_data';
 
+import 'package:base_sdk/src/presentation/components/whats_new_sheet.dart' show NoteText;
 import 'package:base_sdk/src/services/local_storage.dart';
 import 'package:base_sdk/src/services/whats_new.dart';
+import 'package:flutter/foundation.dart' show FlutterError;
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -65,5 +67,12 @@ void main() {
         isNotNull);
     expect(await WhatsNew.due(bundle: _Bundle(_note('2.8.13')), build: '3'),
         isNull);
+  });
+
+  test('a heading with nothing under it is hidden', () {
+    const note = '## Added\n- A new thing\n## Fixed\n## Changed\n- Another\n## Removed\n';
+    expect(NoteText.visibleLines(note), ['## Added', '- A new thing', '## Changed', '- Another']);
+    expect(NoteText.visibleLines('## Only\n'), isEmpty);
+    expect(NoteText.visibleLines('Plain words.\n- A bullet'), ['Plain words.', '- A bullet']);
   });
 }

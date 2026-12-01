@@ -106,7 +106,7 @@
       }
     },
     "base_sdk": {
-      "version": "1.120.1",
+      "version": "1.122.0",
       "files": {
         "lib/main.dart": "1e386ac58c0f0508f0553b18136e7613f10f5d2536b8f9f036453155e2762051",
         "lib/presentation/app_widget.dart": "31cc82c45b6e2d88a1ecfe7609daec187095a7be9b8846f1963ebeedead7433e",
@@ -234,7 +234,7 @@
       }
     },
     "auth_sdk": {
-      "version": "1.26.4",
+      "version": "1.26.5",
       "files": {
         "lib/presentation/routes/auth_route_pages.dart": "324cea053914435dd428174b60946c6431dc15ca8e8e8df2a69f66c2cad4f3c5",
         "lib/presentation/routes/registration_step_pages.dart": "68aed195fc07db746a0919c7ba6d47ffa445ca86e7d9cf6ee50fbcb00e82d3c2",
@@ -748,20 +748,20 @@
       "hash": "074fe7243b6478c1"
     },
     "base": {
-      "version": "1.120.1",
-      "hash": "2917bcab9dbc28a4"
+      "version": "1.122.0",
+      "hash": "ea5542f2173f29e2"
     },
     "comms": {
       "version": "1.23.7",
-      "hash": "c0d5590501b40f84"
+      "hash": "fc01b566016c7893"
     },
     "telemetry": {
       "version": "1.1.2",
       "hash": "c00e718e39b9e718"
     },
     "auth": {
-      "version": "1.26.4",
-      "hash": "a2f36b9f9476b632"
+      "version": "1.26.5",
+      "hash": "1a522c29cbd70a27"
     },
     "users": {
       "version": "1.5.4",

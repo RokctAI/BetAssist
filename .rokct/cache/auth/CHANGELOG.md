@@ -1,3 +1,7 @@
+## 1.26.5
+
+- feat(auth): Welcome back shows the home SDK's login scene (`AuthEntryConfig.heroBuilder`) above "Welcome back", the same one the card login draws. An app with no hero is unchanged.
+
 ## 1.26.4
 
 - fix(tour): the Login and Reset password tour steps also find a home SDK's own welcome buttons by their key suffix (`.login.login`, `.login.register`). Polaris keys its buttons `polaris.login.*`, so its tour tapped nothing and captured the same picture for Login and Reset password.

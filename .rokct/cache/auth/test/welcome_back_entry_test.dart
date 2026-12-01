@@ -16,6 +16,7 @@
 // device, the sign-in page offers it in one tap, with "Use another account",
 // "Remove from this device" and Skip.
 
+import 'package:auth_sdk/src/common/services/entry_config.dart' show AuthEntryConfig;
 import 'package:base_sdk/src/services/remembered_account.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -54,6 +55,35 @@ void main() {
     await tester.tap(find.byKey(WelcomeBackEntry.anotherKey));
     await tester.tap(find.byKey(WelcomeBackEntry.removeKey));
     expect(taps, ['continue', 'another', 'remove']);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('a home SDK hero shows above Welcome back; none leaves it as it was', (tester) async {
+    await tester.binding.setSurfaceSize(const Size(1200, 3000));
+    addTearDown(() {
+      AuthEntryConfig.heroBuilder = null;
+      tester.binding.setSurfaceSize(null);
+    });
+    Widget page() => ScreenUtilInit(
+          designSize: const Size(390, 844),
+          builder: (_, __) => MaterialApp(
+            home: Scaffold(
+              body: WelcomeBackEntry(
+                account: RememberedAccount(name: 'Thandi Mokoena', email: 'thandi@example.co.za', savedAt: DateTime(2026, 11, 27)),
+                onContinue: () {},
+                onAnotherAccount: () {},
+                onRemove: () {},
+                onSkip: () {},
+              ),
+            ),
+          ),
+        );
+    await tester.pumpWidget(page());
+    expect(find.byKey(const ValueKey('test.hero')), findsNothing);
+    AuthEntryConfig.heroBuilder = (_) => const SizedBox(key: ValueKey('test.hero'), height: 120);
+    await tester.pumpWidget(page());
+    await tester.pump();
+    expect(find.byKey(const ValueKey('test.hero')), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 }

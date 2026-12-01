@@ -1,3 +1,7 @@
+## 1.121.0
+
+- feat: FloatingNavAction takes an optional `text`; when set, the action shows that short word in a pill in place of its icon.
+
 ## 1.118.3
 
 - fix: the AppSheet drag handle is drawn inside the sheet's paper, not on the dim backdrop above it.
@@ -90,6 +94,10 @@
 - feat: `UserRepositoryFacade.updatePassword` takes an optional `currentPassword` (the server requires it for a logged-in change; the forgot-password reset session is exempt). New trkeys `current_password` and `enter_your_current_password`, English and Afrikaans.
 
 # Changelog
+
+## 1.122.0
+
+- fix: the What's new sheet hides a section heading that has nothing under it.
 
 ## 1.113.1
 
