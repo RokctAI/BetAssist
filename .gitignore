@@ -50,3 +50,8 @@ lib/
 
 # Python bytecode from running the .rokct compose/install scripts.
 .rokct/__pycache__/
+
+# Generated desktop platform folders (recreated by flutter create)
+windows/
+linux/
+macos/
