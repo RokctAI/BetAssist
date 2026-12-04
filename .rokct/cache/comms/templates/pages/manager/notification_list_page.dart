@@ -65,6 +65,7 @@ import 'package:comms_sdk/src/common/presentation/notifications/notification_lis
 import 'package:${package}/application/notification/notification_provider.dart';
 import 'package:${package}/presentation/pages/orders/details/order_details_modal.dart';
 import 'package:orders_sdk/src/manager/infrastructure/models/data/order_data.dart'
+import 'package:base_sdk/src/presentation/components/app_sheet.dart';
     as sdk;
 
 @RoutePage()
@@ -132,16 +133,12 @@ class _NotificationListPageState extends ConsumerState<NotificationListPage> {
 
   /// The shipped sheet — phone behaviour.
   void _openOrderSheet(NotificationModel notification) {
-    AppHelpers.showCustomModalBottomSheet(
-      context: context,
-      modal: OrderDetailsModal(
-        // The installed modal is typed on orders_sdk's manager OrderData
-        // and refetches details by id; both models carry the Order docname
-        // as String, so the id passes straight through.
+    showAppSheet(context, (_) => OrderDetailsModal(
+        
+        
+        
         order: sdk.OrderData(id: notification.orderData?.id),
-      ),
-      themedSurface: true,
-    );
+      ), scroll: false, look: AppSheetLook.fromAppStyle(Brightness.light));
   }
 
   @override

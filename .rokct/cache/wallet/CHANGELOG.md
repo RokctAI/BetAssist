@@ -1,3 +1,7 @@
+## 1.12.0
+
+- feat: send, receive, top-up and loan sheets open through base_sdk's shared app sheet (showAppSheet) with the shared head (AppSheetHead), instead of showCustomModalBottomSheet and their own handle and title (Ray, 29 Nov: no old-style modals). Receive no longer paints its own light box in dark mode.
+
 ## 1.11.0
 
 - feat: the transaction detail sheet opens on the shared app sheet (showAppSheet with AppSheetHead) instead of a hand-made sheet shell. The WalletRowDetailSheet API is unchanged. Needs base_sdk 1.118.2.

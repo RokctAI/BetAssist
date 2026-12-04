@@ -1,3 +1,7 @@
+## 1.27.0
+
+- feat: every auth sheet (login, register, phone verify, confirmation, reset password, pending OTP) opens through base_sdk's shared app sheet (showAppSheet) instead of showCustomModalBottomSheet / showModalBottomSheet (Ray, 29 Nov: no old-style modals). Needs base_sdk 1.118.2.
+
 ## 1.26.5
 
 - feat(auth): Welcome back shows the home SDK's login scene (`AuthEntryConfig.heroBuilder`) above "Welcome back", the same one the card login draws. An app with no hero is unchanged.

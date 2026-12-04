@@ -1,8 +1,24 @@
 {
   "packages": {
     "betassist_sdk": {
-      "version": "1.5.1",
-      "files": {},
+      "version": "1.6.0",
+      "files": {
+        "android/app/src/main/res/mipmap-hdpi/ic_launcher.png": "1a3d72a0beb132dea8490bcfb2980190375c638f172989c83f89dcb666709166",
+        "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png": "616e04d0be9b77f92428daaa9b84d3f8a830edaa8f2ecccf1536a485e66d1924",
+        "android/app/src/main/res/mipmap-mdpi/ic_launcher.png": "ca023441dd736f8638a3a4faba3d97182645e382e990e9a9f2eb0a10a9bc0342",
+        "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": "1cf1b39f8eef7d87abb6e01f3d48ff127c76a516d9b93920e9c4f6031ff4d13a",
+        "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png": "92aa5d92d15d587426c2144a6bc1cfe90288fa0b70dece9663748ab1d432d7af",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json": "dfed079afa3113c50b0821741d687a095ab229d3fe1faff3a1f581f32b2caca9",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png": "7ced822b217e8f1dadcf6a3d2fad113c3d390368ad0f7bfe99d03c13a8389323",
+        "macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json": "a12922aecfdfb8aa1396f5ae460694da4ef630084e4615b891e135a95cd2a71f",
+        "macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png": "fc6f087869db25fbd40eade219f0b2bd391250d40a671bf93f83f72b9f8d375e",
+        "macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png": "3fb28c103c3c24f4a7066383ca75c6faa3cd6a0f14623cc459b4e14070138cde",
+        "macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png": "86d597a24d0371d5aba2f6b48860e9beb29ac49fad19e5749861b2ad73023b9f",
+        "macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png": "cac1a6ac49b31f809af0971d149124d1852366d6a1de19d9cf13fc9e0a7c7f0e",
+        "macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png": "bfa91851548f2ea1052b394d454cadc980eb0112c4c9686bd8e710447cae47a1",
+        "macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png": "4c7a36848b88a93e01d2263d57a1b94a4f26724aa5e1d6764990b47748fce29e",
+        "macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png": "b30354d8288acb1141a5980f433db0ba258e2f3940a79c098e2f3ab71cb8254e"
+      },
       "routes": [],
       "app_routes": [],
       "onboarding_slides": [],
@@ -106,14 +122,35 @@
       }
     },
     "base_sdk": {
-      "version": "1.122.0",
+      "version": "1.123.0",
       "files": {
         "lib/main.dart": "1e386ac58c0f0508f0553b18136e7613f10f5d2536b8f9f036453155e2762051",
         "lib/presentation/app_widget.dart": "31cc82c45b6e2d88a1ecfe7609daec187095a7be9b8846f1963ebeedead7433e",
         "lib/presentation/routes/app_router.dart": "3b99e50c60dab1161ccf14aa381f7481ab1baad0223575df04e4bda89a20464b",
         "lib/presentation/routes/route_pages.dart": "32ab7543d1b94e5b5aedd5a59604a390c373d6e881801c875e37f2ddd001d8c8",
         "lib/presentation/theme/theme.dart": "dccd0527934c068d0b8ef48d7d0677d068d1054e7fcc1e1eea1f6682912bfcd5",
-        "lib/presentation/theme/app_style.dart": "a45367fab06abafa465a15d659d631e344f3c1badc06a8880b2298eaf063c535"
+        "lib/presentation/theme/app_style.dart": "a45367fab06abafa465a15d659d631e344f3c1badc06a8880b2298eaf063c535",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon@2x.png": "f0d45eec5d5654768f5351247e6d10a5309365a4948d1aae1698294af30b2dcc",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-20~ipad.png": "a0bbc103b3bc015ccec3ac6806de68d48a278726eb6a6d59855c37950cd591c1",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-20@3x.png": "97f9b5dbb52449997d6cb644ac7adc0e42c2cda873e641c658c42dbe572893c9",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29~ipad.png": "41b9440c36800caac47be04afac3135b699a6cb4ca432d6f22d0d0ed17cfa289",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-20@2x~ipad.png": "0606dc265dd1b6dd08df03a90b7b9b1659c6d0d8133724cfa792c65e7aa50bf9",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40@2x~ipad.png": "4edeb36d690a4fb40d1b923564b5220ad0c82cccee873d8c49cf7ccdf6f17287",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-60@2x~car.png": "f0d45eec5d5654768f5351247e6d10a5309365a4948d1aae1698294af30b2dcc",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-20@2x.png": "0606dc265dd1b6dd08df03a90b7b9b1659c6d0d8133724cfa792c65e7aa50bf9",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29@2x~ipad.png": "c2c86a16df23add98a93d3ade928a8ad57e9cb1b755db309373067897f7f2a7e",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29@2x.png": "c2c86a16df23add98a93d3ade928a8ad57e9cb1b755db309373067897f7f2a7e",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png": "904d4c9fdf1e5cfd99f8374a234126cb688b5561227097c168b799e774e01f85",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40@3x.png": "f0d45eec5d5654768f5351247e6d10a5309365a4948d1aae1698294af30b2dcc",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-60@3x~car.png": "b6b30212ca33e3d3a0f8293f5d143b04cc4cea9776a6ca6a9f5e429ec88d5273",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ipad.png": "4d4be6287e85f6be6fba34ac40a159c8a2e6e12c9d3e2b2f65fc9a50a5209488",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon@2x~ipad.png": "0b7dac7382a61ee5763a64cd3ebe31c9fb47ec7d0324c5ad6519225eb5ec1158",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29.png": "41b9440c36800caac47be04afac3135b699a6cb4ca432d6f22d0d0ed17cfa289",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon@3x.png": "b6b30212ca33e3d3a0f8293f5d143b04cc4cea9776a6ca6a9f5e429ec88d5273",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29@3x.png": "02373e1f13fdb0d818636d08959f3287ee8e1042a3959a9c1a9d30a0e2ca6a89",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-83.5@2x~ipad.png": "59f3f4d2a51a421873b9950137a8419b45d54d0e0658dd86d5c4736f507ff1f1",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40@2x.png": "4edeb36d690a4fb40d1b923564b5220ad0c82cccee873d8c49cf7ccdf6f17287",
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40~ipad.png": "0606dc265dd1b6dd08df03a90b7b9b1659c6d0d8133724cfa792c65e7aa50bf9"
       },
       "routes": [
         {
@@ -234,7 +271,7 @@
       }
     },
     "auth_sdk": {
-      "version": "1.26.5",
+      "version": "1.27.0",
       "files": {
         "lib/presentation/routes/auth_route_pages.dart": "324cea053914435dd428174b60946c6431dc15ca8e8e8df2a69f66c2cad4f3c5",
         "lib/presentation/routes/registration_step_pages.dart": "68aed195fc07db746a0919c7ba6d47ffa445ca86e7d9cf6ee50fbcb00e82d3c2",
@@ -387,7 +424,7 @@
       ]
     },
     "wallet_sdk": {
-      "version": "1.11.0",
+      "version": "1.12.0",
       "files": {
         "lib/presentation/routes/wallet_route_pages.dart": "86d07bc5c2e239b713c49a9caa4f2dc6007ec1e20aa9519aeb960f3fcc8ee5a7"
       },
@@ -475,7 +512,7 @@
       ]
     },
     "comms_sdk": {
-      "version": "1.23.7",
+      "version": "1.24.0",
       "files": {},
       "routes": [],
       "app_routes": [],
@@ -759,36 +796,36 @@
   },
   "sdk_cache": {
     "betassist": {
-      "version": "1.5.1",
-      "hash": "bcb4c2543e19879f"
+      "version": "1.6.0",
+      "hash": "eb86809d6abbe25b"
     },
     "fav": {
       "version": "1.1.3",
       "hash": "074fe7243b6478c1"
     },
     "base": {
-      "version": "1.122.0",
-      "hash": "ea5542f2173f29e2"
+      "version": "1.123.0",
+      "hash": "537c701668070d95"
     },
     "comms": {
-      "version": "1.23.7",
-      "hash": "fc01b566016c7893"
+      "version": "1.24.0",
+      "hash": "77466d9a8eeb2643"
     },
     "telemetry": {
       "version": "1.1.2",
       "hash": "c00e718e39b9e718"
     },
     "auth": {
-      "version": "1.26.5",
-      "hash": "1a522c29cbd70a27"
+      "version": "1.27.0",
+      "hash": "aaeb33e380977e78"
     },
     "users": {
       "version": "1.5.4",
       "hash": "3e77e6342dfd0f4b"
     },
     "wallet": {
-      "version": "1.11.0",
-      "hash": "cfbb11b907b9f627"
+      "version": "1.12.0",
+      "hash": "6e41c7d28959edb0"
     },
     "processing": {
       "version": "1.0.2",

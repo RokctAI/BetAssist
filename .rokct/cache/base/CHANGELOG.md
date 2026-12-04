@@ -1,3 +1,7 @@
+## 1.123.0
+
+- feat: the delete-account sheet, the edit-profile phone and date sheets, the iOS time picker (was a Cupertino popup) and AppHelpers.openDialog open through base_sdk's shared app sheet (showAppSheet, app_sheet.dart) instead of showCustomModalBottomSheet / showModalBottomSheet / showDialog (Ray, 29 Nov: no old-style modals).
+
 ## 1.121.0
 
 - feat: FloatingNavAction takes an optional `text`; when set, the action shows that short word in a pill in place of its icon.

@@ -1,3 +1,7 @@
+## 1.24.0
+
+- feat: the manager notification's order sheet open through base_sdk's shared app sheet (showAppSheet, app_sheet.dart) instead of showCustomModalBottomSheet / showModalBottomSheet / showDialog (Ray, 29 Nov: no old-style modals).
+
 ## 1.23.7
 
 - Notifications inbox: app-styled header instead of the default blue bar, placeholder rows instead of spinners, retry line translated.

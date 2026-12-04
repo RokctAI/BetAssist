@@ -1,6 +1,6 @@
 name: comms_sdk
 description: "comms_sdk - extracted from paas_customer (refork 2026-07-11)."
-version: 1.23.7
+version: 1.24.0
 publish_to: 'none'
 environment:
   sdk: '>=3.10.0 <4.0.0'

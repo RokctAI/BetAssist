@@ -1,6 +1,6 @@
 name: wallet_sdk
 description: "wallet_sdk - extracted from paas_customer (refork 2026-07-11)."
-version: 1.11.0
+version: 1.12.0
 publish_to: 'none'
 environment:
   sdk: '>=3.10.0 <4.0.0'

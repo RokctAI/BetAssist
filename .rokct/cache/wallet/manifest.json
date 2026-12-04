@@ -1,6 +1,7 @@
 {
   "name": "wallet_sdk",
-  "version": "1.11.0",
+  "version": "1.12.0",
+  "_comment_version_1_12_0": "1.11.0 -> 1.12.0: send, receive, top-up and loan sheets open through base_sdk's shared app sheet (showAppSheet) with the shared head (AppSheetHead), instead of showCustomModalBottomSheet and their own handle and title (Ray, 29 Nov: no old-style modals). Receive no longer paints its own light box in dark mode.",
   "_comment_version_1_11_0": "1.10.0 -> 1.11.0: the transaction detail sheet opens on the shared app sheet (showAppSheet with AppSheetHead) instead of a hand-made sheet shell. The WalletRowDetailSheet API is unchanged. Needs base_sdk 1.118.2.",
   "_comment_version_1_10_0": "1.9.5 -> 1.10.0: the remove-card confirmation opens in base_sdk app_sheet.dart as a danger question (no AlertDialog, Ray 2026-11-29); same wording and buttons. Needs base_sdk 1.118.2.",
   "_comment_version_1_9_1": "1.9.0 -> 1.9.1: version for the coach-mark guide mounted on this SDK's primary page (GuideHost and GuideAnchor from base_sdk 1.92.0, off in demo sessions). The mount landed without a version change; see CHANGELOG.",
