@@ -150,7 +150,9 @@
         "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29@3x.png": "02373e1f13fdb0d818636d08959f3287ee8e1042a3959a9c1a9d30a0e2ca6a89",
         "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-83.5@2x~ipad.png": "59f3f4d2a51a421873b9950137a8419b45d54d0e0658dd86d5c4736f507ff1f1",
         "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40@2x.png": "4edeb36d690a4fb40d1b923564b5220ad0c82cccee873d8c49cf7ccdf6f17287",
-        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40~ipad.png": "0606dc265dd1b6dd08df03a90b7b9b1659c6d0d8133724cfa792c65e7aa50bf9"
+        "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40~ipad.png": "0606dc265dd1b6dd08df03a90b7b9b1659c6d0d8133724cfa792c65e7aa50bf9",
+        "android/app/src/main/res/xml/apk_paths.xml": "03e7bcad16a925d2818fd5dffc3e07fe8984ce20e0bf490eb5ca8cdf9aa44727",
+        "android/app/src/main/kotlin/com/app/demo/ApkInstallBridge.kt": "a05bd244481040a27b5137b1d325a50821f4b547ea1fcb5d1c9a14d6926d4287"
       },
       "routes": [
         {
@@ -805,7 +807,7 @@
     },
     "base": {
       "version": "1.123.0",
-      "hash": "537c701668070d95"
+      "hash": "89029764cb93a026"
     },
     "comms": {
       "version": "1.24.0",
