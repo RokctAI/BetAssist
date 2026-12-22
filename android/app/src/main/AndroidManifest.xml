@@ -49,5 +49,15 @@
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
         </intent>
+        <!-- Lets this app see our other apps on the phone (Android 11+); the same
+             entry as base_sdk's template. This app uses
+             rokct.permission.SESSION_HANDOFF but does not define it, on purpose:
+             beside a copy of one of our apps with another key Android would refuse
+             to install or update it. SessionHandoffBridge.guardIsOurs checks whose
+             permission it is instead (agent queue item 423). -->
+        <intent>
+            <action
+                android:name="rokct.intent.action.SESSION_HANDOFF"/>
+        </intent>
     </queries>
 </manifest>
